@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../../../../../../source/repos/ATM Cash Optimization System (Greedy + DP)/ATM Cash Optimization System (Greedy + DP)/ATM Cash Optimization System (Greedy + DP).vcxproj" Id="afb4ac36-e7db-4b4a-8ea7-6aaf82f4325a" />
+</Solution>
